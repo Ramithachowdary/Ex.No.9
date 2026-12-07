@@ -1,10 +1,12 @@
 # Ex.No.9 Exploration of Prompting Techniques for Video Generation
 
-# Date:
-# Reg. No.:
+# Date: 07-12-2026
+# Reg. No.: 212224240130
+# Name: Ramitha Chowdary S 
 
 # Aim:
 To demonstrate the ability of text-to-Video generation tools to reproduce an existing Video by crafting precise prompts. The goal is to identify key elements within the Video and use these details to generate an Video as close as possible to the original.
+
 ## Procedure:
 1.	Analyze the Generated Video:
 ○	Examine the Video carefully, noting key elements such as:
@@ -48,6 +50,31 @@ Tools/LLMs for Video Generation:
 2.	The Final Generated Video: The Video created using your refined prompt.
 3.	Prompts Used: The text prompts created during the experiment.
 4.	Comparison Report: A report highlighting the differences and similarities between the original and generated Videos, along with any adjustments made to the prompt.
+
+# Output:
+# Prompt 1 – Basic Prompt
+```
+A beautiful sunset over a calm lake with mountains and trees.
+```
+<img width="359" height="200" alt="image" src="https://github.com/user-attachments/assets/8a5a972b-3843-45b5-bf47-0e0ea01f59fe" />
+
+# Prompt 2 – Refined Prompt
+```
+A beautiful sunset over purple mountains, with a golden sky, a calm lake reflecting the sunlight, and green trees along the shore.
+```
+<img width="359" height="248" alt="image" src="https://github.com/user-attachments/assets/98598ece-d1e8-453e-ab06-ce2e84a08e24" />
+
+# Prompt 3 – Final Prompt
+```
+"A cinematic and realistic sunset landscape with purple mountains in the background, a golden and pink sky, a calm lake reflecting the sunlight, and a large tree on the left side. Soft clouds move slowly across the sky, gentle ripples appear on the water, and warm natural lighting creates a peaceful atmosphere. Use a wide-angle camera with smooth, slow movement and realistic details.
+```
+<img width="358" height="236" alt="image" src="https://github.com/user-attachments/assets/cf8c5de2-ac4f-4eab-83c2-721c78fa855a" />
+
+# Comparison Report
+<img width="411" height="203" alt="image" src="https://github.com/user-attachments/assets/c8e4d56f-96dd-4b4c-8fc7-6240f0507226" />
+
+# Adjustments Made:
+The prompt was improved by adding specific details about lighting, colours, tree position, water reflection, and camera movement.
 
 ## Conclusion:
 By using detailed and well-crafted prompts, text-to-Video generation models can be effective in reproducing an Video closely. The quality of the generated Video depends on how accurately the prompt describes the Video's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate Videos that closely match real-world visuals, which is useful for creative and practical applications.
